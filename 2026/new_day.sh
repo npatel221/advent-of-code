@@ -6,7 +6,7 @@ YEAR=2026
 DAY_PADDED=$(printf "%02d" "$DAY")
 DIR="day${DAY}"
 WORKSPACE_FILE="2026.code-workspace"
-USER_AGENT="https://github.com by npatel221@gmail.com"
+USER_AGENT="https://github.com by USER.EMAIL"
 
 # Resolve session cookie early (needed for both title scraping and input download)
 if [[ -n "${AOC_SESSION:-}" ]]; then
