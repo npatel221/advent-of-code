@@ -1,11 +1,9 @@
-## Day 1: Dusty Shed
+## Day 01: Dusty Shed
 **Time complexity:**
 
 **Space complexity:**
 
 **Solution:**
-```
-```
 
 ### Approach
 - Part 1:
